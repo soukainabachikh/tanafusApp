@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tanafus
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        sync: false        # عمّريها يدوياً برابط Neon
+      - key: SESSION_SECRET
+        generateValue: true

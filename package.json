@@ -1,0 +1,23 @@
+{
+  "name": "tanafus",
+  "version": "2.0.0",
+  "description": "تطبيق تنافُس في الطاعات — تنافس بين الأخوات في العبادات والأوراد بنظام نقط ولوحة مراتب",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "عبادات",
+    "أوراد",
+    "تنافس",
+    "leaderboard"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.23.0"
+  }
+}
